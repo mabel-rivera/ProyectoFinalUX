@@ -1,0 +1,31 @@
+Registered Users
+===============
+
+User ID: 1
+Email: jhuli@udenar.edu.co
+Created: 2025-11-10 14:34:56
+----------------------------------------
+User ID: 2
+Email: johanna@udenar.edu.co
+Created: 2025-11-10 14:36:36
+----------------------------------------
+User ID: 3
+Email: rocio@udenar.edu.co
+Created: 2025-11-10 14:58:11
+----------------------------------------
+User ID: 4
+Email: leidy@udenar.edu.co
+Created: 2025-11-19 13:30:35
+----------------------------------------
+User ID: 5
+Email: mabel@udenar.edu.co
+Created: 2025-11-19 13:38:48
+----------------------------------------
+User ID: 6
+Email: mireya@udenar.edu.co
+Created: 2025-11-19 13:52:28
+----------------------------------------
+User ID: 7
+Email: aaa@udenar.edu.co
+Created: 2025-11-19 14:03:54
+----------------------------------------

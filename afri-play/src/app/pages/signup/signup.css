@@ -1,0 +1,42 @@
+img{
+    width: 200px;
+    height: auto;
+}
+
+button{
+    background: #E4572E;
+}
+
+.btnSignUp{ /*separa el boton del ultimo input*/
+    margin-top: 15px; 
+}
+
+:host{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh; /*la imagen se pone sobre toda la pantalla*/
+    background-image: url('/images/fondo.jpg');
+    background-size: cover; /*para que la imagen se quede quieta*/
+    background-position: center;
+}
+.login-link-container {
+    text-align: center;
+    margin-top: 1rem; /* mt-3 */
+}
+
+.login-link-btn {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #ff5e3a;
+    font-weight: 500;
+    cursor: pointer;
+
+    text-decoration: underline;
+    text-decoration-color: #ff5e3a;
+    text-underline-offset: 3px;
+}
+.password-toggle {
+    cursor: pointer;
+}

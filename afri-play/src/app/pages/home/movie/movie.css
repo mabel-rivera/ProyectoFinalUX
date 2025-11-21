@@ -1,0 +1,52 @@
+:host {
+    display: block;
+    background: linear-gradient(135deg, #2a2727 15%, #dc7d10 100%);
+    height: 100vh;
+    background-size: cover;
+    overflow: hidden;
+    }
+
+img{
+    width: 900px;
+    height: 400px;
+    display: block;
+    margin: 0 auto;
+    padding-bottom: 20px;
+}
+
+.card{
+    background-color: #291703;
+    width: 1350px;
+}
+
+.card-body{
+    color: white;
+}
+
+.buttons{
+    background-color: white;
+    color: black;
+    width: 200px;
+    height: 40px;
+}
+
+.buttons:hover {
+    background-color: #E4572E;
+    border-color: #E4572E;
+    color: white;
+    }
+
+.btn-outline-light {
+    border-radius: 10px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:150px ;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+    background-color: #fff;
+    color: #000;
+}

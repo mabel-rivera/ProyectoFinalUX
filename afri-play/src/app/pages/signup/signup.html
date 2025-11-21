@@ -1,0 +1,100 @@
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-sm-12 col-md-6 col-lg-6 col-xl-4">
+            <div class="card shadow p-5">
+                <div class="card-body">
+                    <div class="img1">
+                        <img class="shadow" src="images/logo.jpg">
+                    </div>
+
+                    <form (ngSubmit)="onSignup()" #signupForm="ngForm">
+
+                        <div class="mb-3 position-relative">
+                            <label for="name" class="form-label">User name</label>
+                            <input type="text" class="form-control shadow rounded pe-5" id="name" name="name"
+                                [(ngModel)]="name" required #nameInput="ngModel" placeholder="Enter your name">
+                            <div *ngIf="nameInput.invalid && (nameInput.dirty || nameInput.touched)"
+                                class="alert alert-danger mt-1">
+                                <div *ngIf="nameInput.errors?.['required']">Name is required.</div>
+                            </div>
+                            <ion-icon name="person-outline"
+                                class="position-absolute top-50 end-0 me-3 text-muted"></ion-icon>
+                        </div>
+
+                        <div class="mb-3 position-relative">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control shadow rounded pe-5" id="email" name="email"
+                                [(ngModel)]="email" required email #emailInput="ngModel" placeholder="Enter your email">
+                            <div *ngIf="emailInput.invalid && (emailInput.dirty || emailInput.touched)"
+                                class="alert alert-danger mt-1">
+                                <div *ngIf="emailInput.errors?.['required']">Email is required.</div>
+                                <div *ngIf="emailInput.errors?.['email']">Please enter a valid email.</div>
+                            </div>
+                            <ion-icon name="mail-outline"
+                                class="position-absolute top-50 end-0 me-3 text-muted"></ion-icon>
+                        </div>
+
+                        <div class="mb-3 position-relative">
+                            <label for="password" class="form-label">Password</label>
+                            <input 
+                                [type]="showPassword ? 'text' : 'password'"
+                                class="form-control shadow rounded"
+                                id="password"
+                                name="password"
+                                [(ngModel)]="password"
+                                required
+                                minlength="5"
+                                maxlength="10"
+                                #passwordInput="ngModel"
+                                placeholder="Password">
+                            
+                            <ion-icon 
+                                [name]="showPassword ? 'eye-off-outline' : 'eye-outline'"
+                                (click)="togglePassword()"
+                                class="position-absolute top-50 end-0 me-3 text-muted password-toggle">
+                            </ion-icon>
+                        </div>
+
+                        <div class="mb-3 position-relative">
+                            <label for="Conf-Password" class="form-label">Confirm password</label>
+                            <input 
+                                [type]="showConfPassword ? 'text' : 'password'"
+                                class="form-control shadow rounded"
+                                id="Conf-Password"
+                                name="confPassword"
+                                [(ngModel)]="confPassword"
+                                placeholder="Confirm Password">
+                            
+                            <ion-icon 
+                                [name]="showConfPassword ? 'eye-off-outline' : 'eye-outline'"
+                                (click)="toggleConfPassword()"
+                                class="position-absolute top-50 end-0 me-3 text-muted password-toggle">
+                            </ion-icon>
+                        </div>
+
+                        <div *ngIf="error" class="alert alert-danger">
+                            {{ error }}
+                        </div>
+
+                        <div *ngIf="successMessage" class="alert alert-success">
+                            {{ successMessage }}
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btnSignUp btn button shadow"
+                                [disabled]="!signupForm.form.valid">
+                                Sign Up
+                            </button>
+                        </div>
+                        <div class="login-link-container">
+                            <button type="button" (click)="goToLogin()" class="login-link-btn">
+                                I already have an account
+                            </button>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

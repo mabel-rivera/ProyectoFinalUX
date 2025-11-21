@@ -1,0 +1,49 @@
+<!--Implementación de la tarjeta-->
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-sm-6 col-md-6 col-lg-6 col-xl-4">
+            <div class="card shadow p-5">
+                <div class="card-body">
+                    <div class="img1"> <img class="shadow" src="images/logo.jpg"> </div>
+                    <form (ngSubmit)="onLogin()" #loginForm="ngForm">
+                        <div class="mb-3 position-relative">
+                            <input type="email" class="form-control shadow rounded pe-5" id="email" name="email"
+                                [(ngModel)]="email" placeholder="Email" required>
+                            <ion-icon name="mail-outline"
+                                class="position-absolute top-50 end-0 translate-middle-y me-3 text-muted"></ion-icon>
+                        </div>
+                        <div class="mb-3 position-relative">
+                            <input [type]="showPassword ? 'text' : 'password'" class="form-control shadow rounded"
+                                id="password" name="password" [(ngModel)]="password" placeholder="Password" required>
+
+                            <ion-icon [name]="showPassword ? 'eye-off-outline' : 'eye-outline'"
+                                (click)="togglePassword()"
+                                class="position-absolute top-50 end-0 translate-middle-y me-3 text-muted password-toggle">
+                            </ion-icon>
+                        </div>
+                        <div *ngIf="error" class="alert alert-danger">
+                            {{ error }}
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn button shadow" [disabled]="!loginForm.form.valid">Sign
+                                In</button>
+                        </div>
+                        <!--Poner la "o" en medio de los botones-->
+                        <div class="row align-items-center my-2">
+                            <div class="col">
+                                <hr>
+                            </div>
+                            <div class="col-auto text-muted">or</div>
+                            <div class="col">
+                                <hr>
+                            </div>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button routerLink="/signup" class="btn button shadow">Sign Up</button>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
